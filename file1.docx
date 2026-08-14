@@ -1,0 +1,18 @@
+Checking the status: command provides information about the current state of your Git repository. 
+It shows which files are being tracked, which are untracked, and
+ which are staged for the next commit
+
+The command is 
+git status
+
+Creating a Branch:branch is like a separate workspace 
+where you can make changes and try new ideas without affecting the main project.
+git checkout -b my-first-branch
+
+git push  -u  origin my-first-branch
+
+git checkout main            # to work on main branch
+
+
+Adding files to branch
+git add file1.txt
