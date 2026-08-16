@@ -1,0 +1,65 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #dff6ff;
+      color: #222;
+      padding: 30px;
+    }
+
+    h1 {
+      color: #5b3cc4;
+      text-align: center;
+    }
+
+   
+     input, button {
+      padding: 10px;
+      margin: 5px;
+    }
+
+     .container {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #16803c;
+    }
+
+    .option {
+      margin: 15px 0;
+    }
+
+    button {
+      background: #16803c;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #10632e;
+    }
+
+    #total {
+      font-size: 22px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    #mealOptions {
+      display: none;
+      margin-top: 20px;
+      padding: 15px;
+      background: #eef8f0;
+      border-radius: 6px;
+    }
+
+
+   
+  

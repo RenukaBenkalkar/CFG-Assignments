@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Store</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Welcome to Our Cafe Store</h1>
+
+     <div class="container">
+    <h2>Build Your Lunch</h2>
+
+    <div class="option">
+      <label>Choose your bread:</label>
+      <select id="bread">
+        <option value="2.50">White - £2.50</option>
+        <option value="2.80">Wholemeal - £2.80</option>
+        <option value="3.00">Italian Herbs - £3.00</option>
+      </select>
+    </div>
+
+    <div class="option">
+      <label>Choose your filling:</label>
+      <select id="filling">
+        <option value="3.00">Chicken - £3.00</option>
+        <option value="3.50">Tuna - £3.50</option>
+        <option value="3.80">Meatballs - £3.80</option>
+        <option value="2.50">Cheese - £2.50</option>
+      </select>
+    </div>
+
+    <div class="option">
+      <label>Choose a sauce:</label>
+      <select id="sauce">
+        <option value="0">No sauce - £0.00</option>
+        <option value="0.30">BBQ - £0.30</option>
+        <option value="0.30">Sweet Chilli - £0.30</option>
+        <option value="0.30">Garlic Mayo - £0.30</option>
+      </select>
+    </div>
+
+    <button onclick="calculateOrder()">Continue</button>
+
+    <div id="mealOptions">
+      <h3>Make it a meal deal?</h3>
+
+      <label>
+        <input type="checkbox" id="mealDeal">
+        Add a drink and snack for £2.00
+      </label>
+
+      <br><br>
+
+      <select id="drink">
+        <option>Coke</option>
+        <option>Sprite</option>
+        <option>Water</option>
+        <option>Orange Juice</option>
+      </select>
+
+      <select id="snack">
+        <option>Crisps</option>
+        <option>Cookie</option>
+        <option>Chocolate Bar</option>
+      </select>
+
+      <br><br>
+
+      <button onclick="finalTotal()">Place Order</button>
+    </div>
+
+    <div id="total"></div>
+  </div>
+
+
+    <script src="script.js"></script>  
+</body>
+</html>
