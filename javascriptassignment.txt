@@ -1,0 +1,34 @@
+ .shift() to remove the first item from an array.
+eg let animals  =[“rabbit”, “dog”, “cat”,”horse”]
+animals.shift();    removes rabbit from array
+
+ .unshift() to add one or more items to the beginning of an array.
+let colors =[“blue”, “green”,”yellow”]
+colors.unshift(“red”);     add red at the beginning of array
+
+.split() divides a string into a list of items based on a "separator" you choose, such as a comma or a space.
+let cars = “Honda, Mazda,  Ferari”
+let carsArray = cars.split(“,”);
+Array is [“Honda”,”Mazda”,”Ferrari”]
+
+Object methods in JavaScript are functions that are associated with an object as properties. They enable the object to perform specific actions and can manipulate or access the object's own properties.
+
+const user = {    
+name: "John",  
+  age: 30,    
+sayHi: function() {      
+  console.log(`Hello, my name is ${this.name}`);  
+  }
+};
+user.sayHi(); // Output: Hello, my name is John
+
+The onmouseover event in JavaScript is triggered when the mouse pointer moves over an HTML element. It allows developers to execute a function or change the appearance of the element when the user hovers over it.
+The Other DOM events are:
+The 'click' event is triggered when a user clicks on an element, allowing for interactive features like buttons and links
+Keyboard events are triggered by user actions on the keyboard.
+keydown event triggered when used pressed down key.
+
+
+
+
+
