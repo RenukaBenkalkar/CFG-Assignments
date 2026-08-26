@@ -15,4 +15,4 @@ git checkout main            # to work on main branch
 
 
 Adding files to branch
-git add file1.txt
+git add index.txt
