@@ -75,5 +75,11 @@ VALUES
 (7, 6, '2026-08-07', 1, 16.99),
 (8, 8, '2026-08-08', 2, 23.98);
 
+-- Display all customers
+SELECT *
+FROM customers;
 
+-- Display all books
+SELECT *
+FROM books;
 
