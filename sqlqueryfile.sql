@@ -1,0 +1,25 @@
+ -- Query File
+
+--Display all customers
+SELECT *
+FROM customers;
+
+-- Display all books
+SELECT *
+FROM books;
+
+-- Find books that cost more than £20
+SELECT title, author, price
+FROM books
+WHERE price > 20;
+
+-- Find customers whose first name starts with 'S'
+SELECT *
+FROM customers
+WHERE first_name LIKE 'S%';
+
+-- Sort books from most expensive to cheapest
+SELECT title, price
+FROM books
+ORDER BY price DESC;
+
