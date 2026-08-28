@@ -23,3 +23,6 @@ SELECT title, price
 FROM books
 ORDER BY price DESC;
 
+-- Query to delete data
+DELETE FROM orders
+WHERE order_id = 8;
