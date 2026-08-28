@@ -26,3 +26,12 @@ ORDER BY price DESC;
 -- Query to delete data
 DELETE FROM orders
 WHERE order_id = 8;
+
+-- Aggregate functions
+-- Calculate the average book price
+SELECT AVG(price) AS Average-Book-Price
+FROM books;
+
+-- Calculate the total price
+SELECT SUM(total_price) AS Total-Price
+FROM orders;
