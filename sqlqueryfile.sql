@@ -35,3 +35,29 @@ FROM books;
 -- Calculate the total price
 SELECT SUM(total_price) AS Total-Price
 FROM orders;
+
+-- Join customers and orders
+SELECT
+    orders.order_id,
+    customers.first_name,
+    customers.last_name,
+    orders.order_date,
+    orders.quantity,
+    orders.total_price
+FROM orders
+JOIN customers
+    ON orders.customer_id = customers.customer_id;
+    
+
+-- Join orders, customers and books
+SELECT
+    orders.order_id,
+    CONCAT(customers.first_name, ' ', customers.last_name) AS customer_name,
+    books.title,
+    orders.quantity,
+    orders.total_price
+FROM orders
+JOIN customers
+    ON orders.customer_id = customers.customer_id
+JOIN books
+    ON orders.book_id = books.book_id;    
