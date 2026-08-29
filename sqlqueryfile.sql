@@ -69,3 +69,15 @@ FROM books;
 -- Count the number of customers
 SELECT COUNT(*) AS total_customers
 FROM customers;
+
+-- Stored procedure to display all customers
+DELIMITER //
+
+CREATE PROCEDURE getAllCustomers()
+BEGIN
+	SELECT * FROM customers;
+END //
+
+DELIMITER ;
+
+CALL getAllCustomers(); 
