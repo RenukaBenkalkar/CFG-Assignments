@@ -81,3 +81,19 @@ END //
 DELIMITER ;
 
 CALL getAllCustomers(); 
+
+-- stored procedure to update book price
+
+DROP PROCEDURE IF EXISTS updateBookPrice;
+DELIMITER //
+CREATE PROCEDURE updateBookPrice(IN book_id_to_change INT, IN new_price DECIMAL(8, 2))
+BEGIN
+	UPDATE books
+	SET price = new_price
+	WHERE book_id = book_id_to_change;
+END //
+DELIMITER ;
+
+CALL updateBookPrice(1, 30.99);
+
+SELECT * FROM books;
