@@ -95,5 +95,19 @@ END //
 DELIMITER ;
 
 CALL updateBookPrice(1, 30.99);
-
 SELECT * FROM books;
+
+--more queries
+-- Show the number of orders placed by each customer
+SELECT
+    customer_id,
+    COUNT(order_id) AS number_of_orders
+FROM orders
+GROUP BY customer_id;
+
+-- Show total money spent by each customer
+SELECT
+    customer_id,
+    SUM(total_price) AS total_spent
+FROM orders
+GROUP BY customer_id;
