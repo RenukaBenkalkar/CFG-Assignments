@@ -47,7 +47,7 @@ SELECT
 FROM orders
 JOIN customers
     ON orders.customer_id = customers.customer_id;
-    
+
 
 -- Join orders, customers and books
 SELECT
@@ -60,4 +60,12 @@ FROM orders
 JOIN customers
     ON orders.customer_id = customers.customer_id
 JOIN books
-    ON orders.book_id = books.book_id;    
+    ON orders.book_id = books.book_id; 
+
+-- Additional aggregate query: Find the most expensive book
+SELECT MAX(price) AS highest_book_price
+FROM books;   
+
+-- Count the number of customers
+SELECT COUNT(*) AS total_customers
+FROM customers;
