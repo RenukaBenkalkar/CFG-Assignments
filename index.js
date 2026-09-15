@@ -1,0 +1,41 @@
+//import express --downloaded using npm install express
+const express = require("express");
+//create app instance --represent our server/api
+
+//import mysql
+const mysql=require("mysql2");
+
+//sql connection pool
+const pool=mysql.createPool({
+host: process.env.host,
+user: process.env.user,
+password: process.env.password,
+database: process.env.database,
+waitForConnections: true,
+connectionLimit: 10,
+queueLimit:0
+});
+
+const api = express();
+const port = 3000;
+api.use(express.json());
+
+// GET endpoint
+api.get('/Employees', async (req, res) => {
+  const [rows] = await pool.promise().query('select * from Employees');
+  const result = rows.map(row => ({
+    ful_name: row.full_name,
+    email: row.email,
+    age: row.age,
+    address:row.address
+  }));
+  res.json(result);
+  //console.log(result);
+}) 
+
+
+
+api.listen(port, () => {
+  console.log(`Listening on port ${port}`);
+})
+
