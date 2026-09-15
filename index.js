@@ -33,11 +33,32 @@ api.get('/Employees', async (req, res) => {
   //console.log(result);
 }) 
 
-//Post Endpoint
 api.post('/Employees', async (req, res) => {
   const json = req.body;
-  await pool.promise()
-    .query('insert into Employees (full_name, email, age,address) values (?, ?, ?,?)', [json.name, json.email, json.age,json.address]);
+  if (!json.full_name || !json.email || !json.age || !json.address ) {
+    res.status(400).json({
+      message: 'You need to provide full_name, email, age and address'
+    })
+    return;
+  }
+  if (Object.keys(json).length > 4) {
+    res.status(400).json({
+      message: 'You have provided too much information'
+    });
+    return;
+  }
+  try {
+    await pool.promise()
+     .query('insert into Employees (full_name, email, age,address) values (?, ?, ?,?)', [json.name, json.email, json.age,json.address]);
+  } catch (err) {
+    if (err.errno === 1062) {
+      res.status(400).json({
+        message: 'Duplicate email found'
+      })
+      return;
+    }
+    throw err;
+  }
   res.status(201).send();
 })
 
