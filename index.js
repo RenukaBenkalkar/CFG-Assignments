@@ -41,6 +41,15 @@ api.post('/Employees', async (req, res) => {
   res.status(201).send();
 })
 
+//PUT Endpoint
+api.put('/Employees/:id', async (req, res) => {
+  const json = req.body;
+  const id = req.params.id;
+  await pool.promise()
+    .query('update Employees set full_name = ?, email = ?, age = ? address ? where id = ?', [json.full_name, json.email, json.age,json.address, id])
+  res.status(204).send();  
+}) 
+
 
 
 
