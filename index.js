@@ -33,6 +33,15 @@ api.get('/Employees', async (req, res) => {
   //console.log(result);
 }) 
 
+//Post Endpoint
+api.post('/Employees', async (req, res) => {
+  const json = req.body;
+  await pool.promise()
+    .query('insert into Employees (full_name, email, age,address) values (?, ?, ?,?)', [json.name, json.email, json.age,json.address]);
+  res.status(201).send();
+})
+
+
 
 
 api.listen(port, () => {
