@@ -1,0 +1,28 @@
+{
+  "name": "cfg-assignments",
+  "version": "1.0.0",
+  "description": "My name is **Renuka Benkalkar** I am very much looking forward to learn **CFG Full Stack Development**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RenukaBenkalkar/CFG-Assignments.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RenukaBenkalkar/CFG-Assignments/issues"
+  },
+  "homepage": "https://github.com/RenukaBenkalkar/CFG-Assignments#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mysql2": "^3.24.4"
+  }
+}
