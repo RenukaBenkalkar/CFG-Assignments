@@ -1,9 +1,12 @@
 //import express --downloaded using npm install express
 const express = require("express");
-//create app instance --represent our server/api
 
 //import mysql
 const mysql=require("mysql2");
+
+//.evn file
+require('dotenv').config()
+
 
 //sql connection pool
 const pool=mysql.createPool({

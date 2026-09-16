@@ -5,6 +5,8 @@
 2. npm install --save-dev nodemon
 3. npm install express
 4. npm install mysql2
+5. npm install dotenv --save
+
 
 * Added the dev script to package.json
 * Ran npm run dev to start the server
